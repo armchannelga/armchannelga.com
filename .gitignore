@@ -390,3 +390,7 @@ _site_*/
 !source/**/*.zip
 !.gitignore
 !.gitsubmodules
+
+# Browser search runtime: this nested dist directory is a source asset.
+!themes/default/static/flexsearch@0.7.31/dist/
+!themes/default/static/flexsearch@0.7.31/dist/flexsearch.bundle.js
