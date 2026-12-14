@@ -1,38 +1,47 @@
 # 首页
 
-<div class="home-hero">
-  <div class="home-hero-copy">
-    <p class="home-kicker">LINUX FOR HARDWARE ENGINEERS</p>
-    <h1>把 Linux 学成<span class="home-nowrap">硬件工程师</span>的<span class="home-nowrap">日常工具。</span></h1>
-    <p class="home-lead">从第一次打开终端，到目录、管道、进程、文本处理，再到 EDA License 与集群任务调度。这是一份面向 FPGA／IC 工作场景的零基础中文教程。</p>
-    <div class="home-actions">
-      <a class="home-primary-action" href="/books/linux/index.html">开始阅读 Linux 教程</a>
-      <a class="home-text-action" href="/pages/about/index.html">关于我</a>
-    </div>
-    <p class="home-meta">10 个主题 · 命令示例 · 面向实际工作场景</p>
-  </div>
-  <a class="home-cover" href="/books/linux/index.html" aria-label="打开 Linux 教程">
-    <img src="/static/cover/linux.jpg" alt="像素街机风格的 Linux 教程封面，包含 Tux 企鹅和终端元素" width="1280" height="720" />
-  </a>
-</div>
+<h1 class="home-intro">李黎明的官方网站，记录 AI 时代的软硬件实践：</h1>
+<p class="home-focus">FPGA／IC 等硬件 · Web App 等软件 · AI Agent／AI 编程</p>
 
-<section class="home-path" aria-labelledby="learning-path">
-  <div class="home-section-heading">
-    <p class="home-kicker">LEARNING PATH</p>
-    <h2 id="learning-path">从终端基础，到工程环境</h2>
-  </div>
-  <ol class="home-path-list">
-    <li>
-      <span class="home-path-number">01</span>
-      <div><h3>先能独立操作</h3><p>认识发行版和内核，掌握帮助查询、登录、文件与目录管理等高频命令。</p></div>
-    </li>
-    <li>
-      <span class="home-path-number">02</span>
-      <div><h3>再理解命令如何协作</h3><p>学习 Shell、重定向、管道、进程监控，以及 find、grep、sed、awk 的组合使用。</p></div>
-    </li>
-    <li>
-      <span class="home-path-number">03</span>
-      <div><h3>最后进入真实工作场景</h3><p>了解 EDA 工具环境、License 排错，以及 LSF／Slurm 集群任务调度。</p></div>
-    </li>
-  </ol>
+<section class="home-books" aria-label="原创教程">
+  <article class="home-book-card">
+    <a href="/books/linux/index.html" class="home-book-link" aria-label="打开 Linux 基础教程">
+      <span class="home-book-cover">
+        <img src="/static/cover/linux.jpg" alt="像素街机风格的 Linux 教程封面，包含 Tux 企鹅和终端元素" width="1280" height="720" />
+      </span>
+      <span class="home-book-title">Linux 教程</span>
+      <span class="home-book-desc">面向 FPGA／IC 工作场景的零基础中文教程，从终端基础走进真实工程环境！</span>
+    </a>
+  </article>
 </section>
+
+<section class="home-latest" aria-labelledby="home-latest-title">
+  <h2 id="home-latest-title">最新发表的博客文章：</h2>
+  <div id="home-blog-list" class="home-blog-list" aria-live="polite"></div>
+  <noscript><p><a href="/blogs/all/index.html">打开博客列表</a></p></noscript>
+</section>
+
+<script>
+documentReady(async () => {
+    const container = document.getElementById('home-blog-list');
+    try {
+        const resp = await fetch('/blogs/all/index.json');
+        if (!resp.ok) {
+            throw new Error(`Blog index returned ${resp.status}`);
+        }
+        const blogs = (await resp.json()).slice(0, 20);
+        container.innerHTML = blogs.map(blog => {
+            const date = new Date(blog.date).toLocaleDateString('en-US', {
+                year: 'numeric', month: 'long', day: 'numeric'
+            }).toUpperCase();
+            return `<article class="home-blog-item">
+    <time datetime="${blog.date}">${date}</time>
+    <a href="${blog.uri}">${gitsite.encodeHtml(blog.title)}</a>
+</article>`;
+        }).join('');
+    } catch (error) {
+        console.error(error);
+        container.innerHTML = '<p class="home-blog-error">博客列表暂时无法加载，请使用顶部“博客”入口。</p>';
+    }
+});
+</script>

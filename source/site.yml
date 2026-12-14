@@ -1,34 +1,34 @@
 site:
   domain: https://armchannelga.com
-  title: 李黎明的技术笔记
-  description: 李黎明的个人技术网站，分享面向硬件、FPGA 与 IC 工程师的 Linux 入门教程和实践经验。
-  keywords: 李黎明, Leon Lee, armchannelga, Linux, FPGA, IC, EDA, LSF, Slurm, 硬件工程师, Linux教程
+  title: 李黎明的官方网站
+  description: 李黎明的个人官方网站，记录 AI 时代的软硬件实践，涵盖 FPGA、IC、Linux、Web App、AI Agent 与 AI 编程。
+  keywords: 李黎明, Leon Lee, armchannelga, AI, AI Agent, AI编程, Linux, FPGA, IC, EDA, Web App, React, TypeScript, 硬件工程师, Linux教程
   theme: default
   language: zh-CN
   cdn-path: /static
   navigation:
     - title: Linux 教程
       uri: /books/linux/index.html
+    - title: 博客
+      uri: /blogs/all/index.html
     - title: 关于我
       uri: /pages/about/index.html
   git:
     base-url: https://github.com/armchannelga/armchannelga.com/blob/main/source
   contact:
     name: 李黎明
-    github: https://github.com/armchannelga/armchannelga.com
+    github: https://github.com/armchannelga
   books:
     index-marker: true
+  blogs:
+    title: 博客
   search:
     type: browser
   styles:
     display-git-link: false
   footer: |
-    <div class="site-footer-inner">
-      <span>&copy; 2026 李黎明 · armchannelga.com</span>
-      <span class="site-footer-links">
-        <a href="https://github.com/armchannelga/armchannelga.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="/pages/license/index.html">内容许可</a>
-      </span>
+    <div class="site-footer-inner" aria-label="网站页脚">
+      <a href="/">&copy;armchannelga.com</a><span class="site-footer-separator" aria-hidden="true">-</span><span>微博</span><span class="site-footer-separator" aria-hidden="true">-</span><a href="https://github.com/armchannelga" target="_blank" rel="noopener noreferrer">GitHub</a><span class="site-footer-separator" aria-hidden="true">-</span><a href="/pages/license/index.html">License</a>
     </div>
 
 build:
