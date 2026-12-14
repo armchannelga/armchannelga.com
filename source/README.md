@@ -1,25 +1,23 @@
 # 首页
 
-<h1 class="home-intro">李黎明的官方网站，记录 AI 时代的软硬件实践：</h1>
-<p class="home-focus">FPGA／IC 等硬件 · Web App 等软件 · AI Agent／AI 编程</p>
+<h4>李黎明的官方网站为您提供 AI 时代的软硬件实践教程：</h4>
 
-<section class="home-books" aria-label="原创教程">
-  <article class="home-book-card">
-    <a href="/books/linux/index.html" class="home-book-link" aria-label="打开 Linux 基础教程">
-      <span class="home-book-cover">
-        <img src="/static/cover/linux.jpg" alt="像素街机风格的 Linux 教程封面，包含 Tux 企鹅和终端元素" width="1280" height="720" />
-      </span>
-      <span class="home-book-title">Linux 教程</span>
-      <span class="home-book-desc">面向 FPGA／IC 工作场景的零基础中文教程，从终端基础走进真实工程环境！</span>
-    </a>
-  </article>
-</section>
+<div class="home-book-list">
+    <div class="home-book-list-item">
+        <a href="/books/linux/index.html" class="home-book-list-image" aria-label="打开 Linux 基础教程">
+            <div>
+                <img src="/static/cover/linux.jpg" alt="像素街机风格的 Linux 教程封面，包含 Tux 企鹅和终端元素" width="1280" height="720" />
+            </div>
+            <div class="home-book-list-title">Linux 教程</div>
+            <div class="home-book-list-desc">面向FPGA／IC场景的零基础Linux教程！</div>
+        </a>
+    </div>
+</div>
 
-<section class="home-latest" aria-labelledby="home-latest-title">
-  <h2 id="home-latest-title">最新发表的博客文章：</h2>
-  <div id="home-blog-list" class="home-blog-list" aria-live="polite"></div>
-  <noscript><p><a href="/blogs/all/index.html">打开博客列表</a></p></noscript>
-</section>
+<h4>最新发表的博客文章：</h4>
+
+<div id="home-blog-list" class="home-blog-list" aria-live="polite"></div>
+<noscript><p><a href="/blogs/all/index.html">打开博客列表</a></p></noscript>
 
 <script>
 documentReady(async () => {
@@ -34,10 +32,10 @@ documentReady(async () => {
             const date = new Date(blog.date).toLocaleDateString('en-US', {
                 year: 'numeric', month: 'long', day: 'numeric'
             }).toUpperCase();
-            return `<article class="home-blog-item">
-    <time datetime="${blog.date}">${date}</time>
-    <a href="${blog.uri}">${gitsite.encodeHtml(blog.title)}</a>
-</article>`;
+            return `<div class="home-blog-list-item">
+    <div><time class="text-sm font-semibold uppercase" datetime="${blog.date}">${date}</time></div>
+    <div><a href="${blog.uri}">${gitsite.encodeHtml(blog.title)}</a></div>
+</div>`;
         }).join('');
     } catch (error) {
         console.error(error);

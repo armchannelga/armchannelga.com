@@ -11,7 +11,7 @@
 3. 对改编内容采用相同许可协议；
 4. 明确标注你所做的修改。
 
-网站 Logo、favicon、Linux 教程封面以及另有说明的素材，不因上述文字许可而自动获得单独复用授权。
+网站 Logo、favicon、Linux 教程封面、孙悟空作者头像以及另有说明的素材，不因上述文字许可而自动获得单独复用授权。孙悟空头像来自 Iconspedia 的 Popular Anime Icons 图标集，经 <a href="https://www.softicons.com/culture-icons/popular-anime-icons-by-iconspedia/dragon-ball-goku-icon" target="_blank" rel="noopener noreferrer">SoftIcons</a> 获取；《七龙珠》及孙悟空角色权利归各自权利人所有。
 
 ## 第三方技术组件
 

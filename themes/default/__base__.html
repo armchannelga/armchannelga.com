@@ -441,7 +441,7 @@
                     <nav class="gsc-nav gsc-nav-right font-semibold">
                         <ul class="flex space-x-4">
                             <!-- search -->
-                            <li><a class="inline-block py-4" href="#0" onclick="gitsite.showSearch();return false;" aria-label="搜索本站内容" title="搜索">
+                            <li><a id="gsi-search-button" class="inline-block py-4" href="#0" onclick="gitsite.showSearch();return false;" aria-label="搜索本站内容" title="搜索">
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                                         stroke-width="1.5" stroke="currentColor" class="inline-block w-6 h-6">
                                         <path stroke-linecap="round" stroke-linejoin="round"
@@ -518,6 +518,23 @@
             </div>
         </div>
     </div>
+    <script>
+        document.addEventListener('keydown', (event) => {
+            if (event.key !== 'Escape') {
+                return;
+            }
+            const search = document.getElementById('gsi-search');
+            if (!search.classList.contains('hidden')) {
+                gitsite.hideSearch();
+                document.getElementById('gsi-search-button').focus();
+                return;
+            }
+            const offcanvas = document.getElementById('gsi-offcanvas');
+            if (!offcanvas.classList.contains('hidden')) {
+                gitsite.hideOffcanvas();
+            }
+        });
+    </script>
     <script>
         window.onsearchready = (searchFn) => {
             // debug search on console:
