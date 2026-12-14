@@ -1,6 +1,6 @@
 # armchannelga.com
 
-李黎明的个人技术网站，首版提供面向硬件、FPGA／IC 工程师的 Linux 基础教程。
+李黎明的官方网站，首版提供面向硬件、FPGA／IC 工程师的 Linux 基础教程。
 
 网站使用 GitSite 生成静态页面，通过 GitHub Actions 部署到 GitHub Pages，正式域名为 <https://armchannelga.com>。
 
