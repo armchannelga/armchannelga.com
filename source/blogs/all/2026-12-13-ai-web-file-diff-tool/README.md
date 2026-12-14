@@ -176,6 +176,19 @@ const digest = async (file: File) => {
 
 修复后，同一个测试用例被正确识别。
 
+<figure style="max-width:800px;margin:24px auto 28px;text-align:center;">
+  <a href="diffline-folder-compare.png" target="_blank" rel="noopener noreferrer"
+    aria-label="查看对照 Diffline 文件夹对比原图" style="display:block;">
+    <img src="diffline-folder-compare.png" width="1911" height="933"
+      alt="对照 Diffline 的文件夹对比结果与代码差异视图"
+      loading="lazy" decoding="async"
+      style="display:block;width:100%;max-width:800px;height:auto;margin:0;border:1px solid var(--component-border);border-radius:8px;box-shadow:0 4px 18px rgb(15 23 42 / 8%);" />
+  </a>
+  <figcaption style="margin-top:10px;color:var(--semantic-text);opacity:0.72;font-size:14px;line-height:1.6;">
+    对照 Diffline 的文件夹对比视图：上方显示文件状态，下方展示选中文件的双栏代码差异。点击图片可查看原图。
+  </figcaption>
+</figure>
+
 这也是整个项目中最值得记录的一次迭代：**AI 可以很快给出实现，但正确性必须由真实场景证明。**
 
 ## 六、AI 不只是写代码，也参与了验证
