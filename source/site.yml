@@ -7,7 +7,7 @@ site:
   language: zh-CN
   cdn-path: /static
   navigation:
-    - title: Linux 教程
+    - title: Linux教程
       uri: /books/linux/index.html
     - title: 博客
       uri: /blogs/all/index.html
