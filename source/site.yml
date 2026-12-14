@@ -17,6 +17,8 @@ site:
     base-url: https://github.com/armchannelga/armchannelga.com/blob/main/source
   contact:
     name: 李黎明
+    avatar: static/avatar-leonlee.png
+    signature: 高级FPGA开发工程师
     github: https://github.com/armchannelga
   books:
     index-marker: true

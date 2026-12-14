@@ -214,15 +214,28 @@ div.home-blog-list div.home-blog-list-item {
     white-space: nowrap;
 }
 
-/* Blog author identity, shared by every article. */
-.blog-author {
+/* License page */
+.license-badge-link {
+    display: inline-block;
+    margin: 20px 0 8px;
+}
+
+#gsi-content img.license-badge {
+    display: block;
+    width: 150px;
+    height: auto;
+    margin: 0;
+}
+
+/* Shared author identity for every blog article and book chapter. */
+.site-author {
     display: flex;
     align-items: flex-start;
     gap: 16px;
     margin: 18px 0 24px;
 }
 
-#gsi-content img.blog-author-avatar {
+#gsi-content img.site-author-avatar {
     flex: 0 0 64px;
     width: 64px;
     height: 64px;
@@ -230,7 +243,7 @@ div.home-blog-list div.home-blog-list-item {
     object-fit: contain;
 }
 
-.blog-author-primary {
+.site-author-primary {
     display: flex;
     min-height: 28px;
     flex-wrap: wrap;
@@ -238,24 +251,24 @@ div.home-blog-list div.home-blog-list-item {
     gap: 6px;
 }
 
-.blog-author-name {
+.site-author-name {
     margin-right: 2px;
     color: rgb(2 132 199);
     font-weight: 500;
     line-height: 28px;
 }
 
-.dark .blog-author-name {
+.dark .site-author-name {
     color: rgb(56 189 248);
 }
 
-.blog-author-socials {
+.site-author-socials {
     display: inline-flex;
     align-items: center;
     gap: 5px;
 }
 
-.blog-author-social {
+.site-author-social {
     display: inline-flex;
     width: 28px;
     height: 28px;
@@ -264,36 +277,36 @@ div.home-blog-list div.home-blog-list-item {
     border-radius: 9999px;
 }
 
-.blog-author-social > svg,
-.blog-author-social > svg.gsc-icon {
+.site-author-social > svg,
+.site-author-social > svg.gsc-icon {
     display: block;
     width: 26px;
     height: 26px;
     margin: 0;
 }
 
-a.blog-author-social {
+a.site-author-social {
     transition: transform 150ms ease-out, opacity 150ms ease-out;
 }
 
-a.blog-author-social:hover {
+a.site-author-social:hover {
     opacity: 0.82;
     transform: translateY(-1px);
 }
 
-.blog-author-social-github {
+.site-author-social-github {
     color: rgb(107 114 128);
 }
 
-.dark .blog-author-social-github {
+.dark .site-author-social-github {
     color: rgb(209 213 219);
 }
 
-.blog-author-social-pending {
+.site-author-social-pending {
     cursor: default;
 }
 
-.blog-author-signature {
+.site-author-signature {
     margin-top: 2px;
     line-height: 28px;
 }

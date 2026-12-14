@@ -3,6 +3,7 @@
     <div id="gsi-chapter-title">
         <h1>{{ chapter.title }}</h1>
     </div>
+    {% include "__author__.html" %}
     <div id="gsi-chapter-content">
         {{ chapter.htmlContent | safe }}
     </div>

@@ -13,6 +13,7 @@ The original website's articles, tutorials, blog posts, personal branding, analy
 
 - Linux tutorial cover: supplied by the site owner for `armchannelga.com`.
 - Site logo and favicon: original pixel-art microchip and terminal emblem created for `armchannelga.com`.
-- Blog author avatar: “Dragon Ball Goku Icon” from the Popular Anime Icons set by Iconspedia, obtained from [SoftIcons](https://www.softicons.com/culture-icons/popular-anime-icons-by-iconspedia/dragon-ball-goku-icon), whose asset page states “Commercial usage: Allowed”. Dragon Ball and Goku belong to their respective rights holders; the avatar is not covered by the site's original-content license.
+- Author avatar: supplied by the site owner and adapted with brighter colors and stronger pixelation for `armchannelga.com`.
+- CC BY-NC-SA 4.0 badge: official license button from the [Creative Commons press kit](https://mirrors.creativecommons.org/presskit/buttons/80x15/svg/by-nc-sa.svg), used to identify the site's content license.
 
 Bundled fonts, KaTeX and other theme dependencies retain their respective upstream licenses within the theme's static asset directories.
