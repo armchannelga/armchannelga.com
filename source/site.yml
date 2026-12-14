@@ -1,0 +1,39 @@
+site:
+  domain: https://armchannelga.com
+  title: 李黎明的技术笔记
+  description: 李黎明的个人技术网站，分享面向硬件、FPGA 与 IC 工程师的 Linux 入门教程和实践经验。
+  keywords: 李黎明, Leon Lee, armchannelga, Linux, FPGA, IC, EDA, LSF, Slurm, 硬件工程师, Linux教程
+  theme: default
+  language: zh-CN
+  cdn-path: /static
+  navigation:
+    - title: Linux 教程
+      uri: /books/linux/index.html
+    - title: 关于我
+      uri: /pages/about/index.html
+  git:
+    base-url: https://github.com/armchannelga/armchannelga.com/blob/main/source
+  contact:
+    name: 李黎明
+    github: https://github.com/armchannelga/armchannelga.com
+  books:
+    index-marker: true
+  search:
+    type: browser
+  styles:
+    display-git-link: false
+  footer: |
+    <div class="site-footer-inner">
+      <span>&copy; 2026 李黎明 · armchannelga.com</span>
+      <span class="site-footer-links">
+        <a href="https://github.com/armchannelga/armchannelga.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/pages/license/index.html">内容许可</a>
+      </span>
+    </div>
+
+build:
+  copy:
+    - favicon.ico
+    - robots.txt
+    - sitemap.xml
+    - CNAME
