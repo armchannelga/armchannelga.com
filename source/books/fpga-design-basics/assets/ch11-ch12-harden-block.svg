@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500" role="img">
+<title>跨 harden 的 32 拍延迟链路</title>
+<desc>模块 A 位于 hardenA，模块 B 和模块 C 位于 hardenB；A 与 B 之间的数据与反压各经过 32 拍延迟。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" text-anchor="start" fill="#334155" font-weight="bold" x="60" y="52" dominant-baseline="alphabetic" xml:space="preserve">harden 划分与 32 拍时延</text>
+<rect fill="#edf7ee" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x="60" y="120" width="280" height="270" rx="16"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" text-anchor="middle" fill="#1f2328" font-weight="bold" x="200" y="105" dominant-baseline="alphabetic" xml:space="preserve">hardenA</text>
+<rect fill="#ffffff" stroke="#2e7d32" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="155" y="205" width="90" height="100" rx="10"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="200" y="245" xml:space="preserve">模块</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="200" y="265" xml:space="preserve">A</text>
+<rect fill="#eaf4fd" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x="530" y="120" width="430" height="270" rx="16"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" text-anchor="middle" fill="#1f2328" font-weight="bold" x="715" y="105" dominant-baseline="alphabetic" xml:space="preserve">hardenB</text>
+<rect fill="#ffffff" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="565" y="205" width="90" height="100" rx="10"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="610" y="245" xml:space="preserve">模块</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="610" y="265" xml:space="preserve">B</text>
+<rect fill="#ffffff" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="775" y="205" width="125" height="100" rx="10"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="837.5" y="245" xml:space="preserve">模块</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="837.5" y="265" xml:space="preserve">C</text>
+<line fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="340" y1="225" x2="530" y2="225"/>
+<polygon points="530,225 519,229.95 519,220.05" fill="#1f2937"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" x="435" y="207" dominant-baseline="alphabetic" xml:space="preserve">数据 32 拍时延</text>
+<line fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="530" y1="300" x2="340" y2="300"/>
+<polygon points="340,300 351,295.05 351,304.95" fill="#c2410c"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" x="435" y="328" dominant-baseline="alphabetic" xml:space="preserve">反压信号 32 拍时延</text>
+<line fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="655" y1="230" x2="775" y2="230"/>
+<polygon points="775,230 765,234.5 765,225.5" fill="#1f2937"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#1f2328" x="715" y="216" dominant-baseline="alphabetic" xml:space="preserve">data</text>
+<line fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="775" y1="285" x2="655" y2="285"/>
+<polygon points="655,285 665,280.5 665,289.5" fill="#c2410c"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#1f2328" x="715" y="310" dominant-baseline="alphabetic" xml:space="preserve">反压</text>
+</svg>

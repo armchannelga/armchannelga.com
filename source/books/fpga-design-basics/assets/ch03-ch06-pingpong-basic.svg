@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img">
+<title>乒乓操作典型结构</title>
+<desc>输入数据流选择单元、两个数据缓冲模块、输出数据流选择单元与数据流运算处理模块。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect fill="#eaf2fb" stroke="#3b6e9f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="120" y="120" width="130" height="220" rx="6"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="185" y="192.5" xml:space="preserve">输入数据流</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="185" y="211.25" xml:space="preserve">选择单元</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="185" y="230" xml:space="preserve"></text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="185" y="248.75" xml:space="preserve">MUX</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="185" y="267.5" xml:space="preserve">2选1</text>
+<rect fill="#f3f7f2" stroke="#587a52" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="340" y="100" width="150" height="80" rx="6"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="415" y="130.625" xml:space="preserve">数据缓冲</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="415" y="149.375" xml:space="preserve">模块1</text>
+<rect fill="#f3f7f2" stroke="#587a52" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="340" y="280" width="150" height="80" rx="6"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="415" y="310.625" xml:space="preserve">数据缓冲</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="415" y="329.375" xml:space="preserve">模块2</text>
+<rect fill="#eaf2fb" stroke="#3b6e9f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="580" y="120" width="130" height="220" rx="6"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="192.5" xml:space="preserve">输出数据流</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="211.25" xml:space="preserve">选择单元</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="230" xml:space="preserve"></text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="248.75" xml:space="preserve">MUX</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="267.5" xml:space="preserve">2选1</text>
+<rect fill="#f8f1fb" stroke="#7d5a91" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="800" y="170" width="160" height="120" rx="6"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="880" y="220.625" xml:space="preserve">数据流运算</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="880" y="239.375" xml:space="preserve">处理模块</text>
+<line fill="none" stroke="#1f2328" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" x1="40" y1="230" x2="120" y2="230"/>
+<polygon points="120,230 109,234.95 109,225.05" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" x1="250" y1="140" x2="340" y2="140"/>
+<polygon points="340,140 330,144.5 330,135.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" x1="250" y1="320" x2="340" y2="320"/>
+<polygon points="340,320 330,324.5 330,315.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" x1="490" y1="140" x2="580" y2="140"/>
+<polygon points="580,140 570,144.5 570,135.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" x1="490" y1="320" x2="580" y2="320"/>
+<polygon points="580,320 570,324.5 570,315.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" x1="710" y1="230" x2="800" y2="230"/>
+<polygon points="800,230 789,234.95 789,225.05" fill="#1f2328"/>
+</svg>

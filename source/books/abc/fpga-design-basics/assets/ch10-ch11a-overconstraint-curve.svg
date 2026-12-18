@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img">
+<title>过约束曲线</title>
+<desc>实际速度与约束速度关系的趋势示意。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" x="24" y="36" dominant-baseline="alphabetic" xml:space="preserve">过约束：实际速度 vs 约束速度</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="380" x2="760" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="384" dominant-baseline="alphabetic" xml:space="preserve">80</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="330" x2="760" y2="330"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="334" dominant-baseline="alphabetic" xml:space="preserve">90</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="280" x2="760" y2="280"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="284" dominant-baseline="alphabetic" xml:space="preserve">100</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="230" x2="760" y2="230"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="234" dominant-baseline="alphabetic" xml:space="preserve">110</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="180" x2="760" y2="180"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="184" dominant-baseline="alphabetic" xml:space="preserve">120</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="130" x2="760" y2="130"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="134" dominant-baseline="alphabetic" xml:space="preserve">130</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="80" x2="760" y2="80"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="end" fill="#57606a" font-weight="normal" x="108" y="84" dominant-baseline="alphabetic" xml:space="preserve">140</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="120" y1="80" x2="120" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="120" y="402" dominant-baseline="alphabetic" xml:space="preserve">0</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="248" y1="80" x2="248" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="248" y="402" dominant-baseline="alphabetic" xml:space="preserve">50</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="376" y1="80" x2="376" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="376" y="402" dominant-baseline="alphabetic" xml:space="preserve">100</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="504" y1="80" x2="504" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="504" y="402" dominant-baseline="alphabetic" xml:space="preserve">150</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="632" y1="80" x2="632" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="632" y="402" dominant-baseline="alphabetic" xml:space="preserve">200</text>
+<line fill="none" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="760" y1="80" x2="760" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal" x="760" y="402" dominant-baseline="alphabetic" xml:space="preserve">250</text>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="120" y1="80" x2="120" y2="380"/>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="120" y1="380" x2="760" y2="380"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#334e68" font-weight="bold" x="440" y="438" dominant-baseline="alphabetic" xml:space="preserve">Constraint (MHz)</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#334e68" font-weight="bold" x="24" y="58" dominant-baseline="alphabetic" xml:space="preserve">Actual (MHz)</text>
+<polyline fill="none" stroke="#1d4f91" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" points="248,295 299.2,293.5 350.4,290 363.2,255 376,165 401.6,145 427.2,125 452.8,110 465.6,122.5 504,127.5 580.8,127.5 632,127.5"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="end" fill="#57606a" font-weight="normal" x="830" y="300" dominant-baseline="alphabetic" xml:space="preserve">（曲线仅画到约 200 MHz）</text>
+<line fill="none" stroke="#b42318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="452.8" y1="80" x2="452.8" y2="110"/>
+<circle fill="#b42318" stroke="#b42318" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" cx="452.8" cy="110" r="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#b42318" font-weight="normal" x="460.8" y="100" dominant-baseline="alphabetic" xml:space="preserve">峰值约 134 MHz（约束约 130 MHz）</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#5b6570" font-weight="normal" x="22" y="500" dominant-baseline="alphabetic" xml:space="preserve">曲线读数为近似值，非实测数据点；250 MHz 处无数据点。</text>
+</svg>

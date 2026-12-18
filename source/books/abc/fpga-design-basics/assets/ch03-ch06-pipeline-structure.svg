@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img">
+<title>流水线基本结构</title>
+<desc>n 个操作步骤单流向串联，输入逐个经过 Step 1 至 Step n。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect fill="#e2e5e9" stroke="#6f7780" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="90" y="95" width="130" height="80" rx="4"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="155" y="135" xml:space="preserve">Step 1</text>
+<rect fill="#e2e5e9" stroke="#6f7780" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="280" y="95" width="130" height="80" rx="4"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="345" y="135" xml:space="preserve">Step 2</text>
+<rect fill="#e2e5e9" stroke="#6f7780" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="580" y="95" width="130" height="80" rx="4"/>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="645" y="135" xml:space="preserve">Step n</text>
+<text font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="34" text-anchor="start" fill="#1f2328" font-weight="bold" x="466" y="151" dominant-baseline="alphabetic" xml:space="preserve">…</text>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="20" y1="135" x2="90" y2="135"/>
+<polygon points="90,135 80,139.5 80,130.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="220" y1="135" x2="280" y2="135"/>
+<polygon points="280,135 270,139.5 270,130.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" x1="410" y1="135" x2="444" y2="135"/>
+<polygon points="444,135 436,138.6 436,131.4" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="528" y1="135" x2="580" y2="135"/>
+<polygon points="580,135 570,139.5 570,130.5" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" x1="710" y1="135" x2="790" y2="135"/>
+<polygon points="790,135 780,139.5 780,130.5" fill="#1f2328"/>
+</svg>

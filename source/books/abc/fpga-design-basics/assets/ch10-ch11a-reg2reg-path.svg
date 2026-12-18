@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img">
+<title>寄存器到寄存器时序路径（公式1）</title>
+<desc>静态寄存器到寄存器路径与延迟标注示意。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" x="24" y="36" dominant-baseline="alphabetic" xml:space="preserve">寄存器到寄存器时序路径（公式1）</text>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="120" y="90" width="150" height="130" rx="3"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="142" y="135" dominant-baseline="alphabetic" xml:space="preserve">D</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="238" y="135" dominant-baseline="alphabetic" xml:space="preserve">Q</text>
+<polygon fill="#ffffff" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="184,220 206,220 195,200"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="start" fill="#334e68" font-weight="normal" x="130" y="212" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="740" y="90" width="150" height="130" rx="3"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="762" y="135" dominant-baseline="alphabetic" xml:space="preserve">D</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="858" y="135" dominant-baseline="alphabetic" xml:space="preserve">Q</text>
+<polygon fill="#ffffff" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="804,220 826,220 815,200"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="start" fill="#334e68" font-weight="normal" x="750" y="212" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<line fill="none" stroke="#6b7a90" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="208" y1="202" x2="252" y2="148"/>
+<polygon points="252,148 249.455,157.535 243.175,152.419" fill="#6b7a90"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#334e68" font-weight="normal" x="158" y="168" dominant-baseline="alphabetic" xml:space="preserve">Tcko</text>
+<line fill="none" stroke="#6b7a90" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="770" y1="148" x2="812" y2="202"/>
+<polygon points="812,202 803.278,197.382 809.671,192.409" fill="#6b7a90"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#334e68" font-weight="normal" x="800" y="168" dominant-baseline="alphabetic" xml:space="preserve">Tsetup</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="60" y1="130" x2="120" y2="130"/>
+<polygon points="120,130 111,134.05 111,125.95" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="270" y1="130" x2="432" y2="130"/>
+<polygon points="432,130 423,134.05 423,125.95" fill="#1f2328"/>
+<path fill="#fff5df" stroke="#9a6700" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M 446.0 104.9 C 449.6 76.2 485.1 67.2 507.3 82.5 C 536.7 58.3 575.8 76.2 570.4 106.7 C 602.4 124.6 584.7 162.3 550.9 162.3 C 528.7 192.8 479.8 184.7 467.3 156.9 C 430.0 153.3 416.7 120.1 446.0 104.9 Z"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="510" y="136" xml:space="preserve">组合逻辑</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#7a4d00" font-weight="bold" x="510" y="74" dominant-baseline="alphabetic" xml:space="preserve">Tlogic</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="590" y1="130" x2="740" y2="130"/>
+<polygon points="740,130 731,134.05 731,125.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#334e68" font-weight="bold" x="662" y="112" dominant-baseline="alphabetic" xml:space="preserve">Tnet</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="890" y1="130" x2="980" y2="130"/>
+<polygon points="980,130 971,134.05 971,125.95" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="90" y1="360" x2="970" y2="360"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="195" y1="360" x2="195" y2="220"/>
+<polygon points="195,220 199.05,229 190.95,229" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="815" y1="360" x2="815" y2="220"/>
+<polygon points="815,220 819.05,229 810.95,229" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#334e68" font-weight="normal" x="80" y="384" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#334e68" font-weight="normal" x="205" y="332" dominant-baseline="alphabetic" xml:space="preserve">Tcd1</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#334e68" font-weight="normal" x="825" y="332" dominant-baseline="alphabetic" xml:space="preserve">Tcd2</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#5b6570" font-weight="normal" x="22" y="430" dominant-baseline="alphabetic" xml:space="preserve">Tcd1/Tcd2 为时钟支路延迟，Tcko/Tlogic/Tnet/Tsetup 为路径延迟；不按比例。</text>
+</svg>

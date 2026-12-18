@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img">
+<title>MAC with long path</title>
+<desc>三个乘法器与加法器之间没有寄存器，构成组合逻辑长路径。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" x="24" y="36" dominant-baseline="alphabetic" xml:space="preserve">MAC with long path</text>
+<rect fill="#fff7f5" stroke="#b42318" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x="400" y="60" width="430" height="310" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#b42318" font-weight="bold" x="414" y="50" dominant-baseline="alphabetic" xml:space="preserve">long path：乘法器 → 加法器（中间无寄存器）</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#334e68" font-weight="bold" x="305" y="95" dominant-baseline="alphabetic" xml:space="preserve">A[7:0]</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="350" y1="95" x2="532" y2="95"/>
+<polygon points="532,95 523,99.05 523,90.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#334e68" font-weight="bold" x="305" y="215" dominant-baseline="alphabetic" xml:space="preserve">B[7:0]</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="350" y1="215" x2="532" y2="215"/>
+<polygon points="532,215 523,219.05 523,210.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#334e68" font-weight="bold" x="305" y="335" dominant-baseline="alphabetic" xml:space="preserve">C[7:0]</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="350" y1="335" x2="532" y2="335"/>
+<polygon points="532,335 523,339.05 523,330.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1d4f91" font-weight="bold" x="122" y="430" dominant-baseline="alphabetic" xml:space="preserve">X[7:0]</text>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="170" y1="435" x2="220" y2="435"/>
+<polygon points="220,435 211,439.05 211,430.95" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="180" y1="435" x2="180" y2="128"/>
+<polygon points="180,128 184.05,137 175.95,137" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="180" y1="128" x2="560" y2="128"/>
+<polygon points="560,128 551,132.05 551,123.95" fill="#1d4f91"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="220" y="390" width="100" height="80" rx="3"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="242" y="435" dominant-baseline="alphabetic" xml:space="preserve">D</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="288" y="435" dominant-baseline="alphabetic" xml:space="preserve">Q</text>
+<polygon fill="#ffffff" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="259,470 281,470 270,450"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="start" fill="#334e68" font-weight="normal" x="230" y="462" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="360" y="390" width="100" height="80" rx="3"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="382" y="435" dominant-baseline="alphabetic" xml:space="preserve">D</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="428" y="435" dominant-baseline="alphabetic" xml:space="preserve">Q</text>
+<polygon fill="#ffffff" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="399,470 421,470 410,450"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="start" fill="#334e68" font-weight="normal" x="370" y="462" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1d4f91" font-weight="bold" x="270" y="382" dominant-baseline="alphabetic" xml:space="preserve">X1[7:0]</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1d4f91" font-weight="bold" x="410" y="382" dominant-baseline="alphabetic" xml:space="preserve">X2[7:0]</text>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="320" y1="435" x2="360" y2="435"/>
+<polygon points="360,435 351,439.05 351,430.95" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="340" y1="435" x2="340" y2="248"/>
+<polygon points="340,248 344.05,257 335.95,257" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="340" y1="248" x2="560" y2="248"/>
+<polygon points="560,248 551,252.05 551,243.95" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="460" y1="435" x2="500" y2="435"/>
+<polygon points="500,435 491,439.05 491,430.95" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="460" y1="435" x2="460" y2="368"/>
+<polygon points="460,368 464.05,377 455.95,377" fill="#1d4f91"/>
+<line fill="none" stroke="#1d4f91" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="460" y1="368" x2="560" y2="368"/>
+<polygon points="560,368 551,372.05 551,363.95" fill="#1d4f91"/>
+<circle fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" cx="560" cy="100" r="28"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="560" y="100" xml:space="preserve">*</text>
+<circle fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" cx="560" cy="220" r="28"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="560" y="220" xml:space="preserve">*</text>
+<circle fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" cx="560" cy="340" r="28"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="560" y="340" xml:space="preserve">*</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="588" y1="100" x2="700" y2="100"/>
+<polygon points="700,100 691,104.05 691,95.95" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="700" y1="100" x2="735" y2="190"/>
+<polygon points="735,190 727.963,183.08 735.513,180.144" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="588" y1="220" x2="722" y2="220"/>
+<polygon points="722,220 713,224.05 713,215.95" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="588" y1="340" x2="700" y2="340"/>
+<polygon points="700,340 691,344.05 691,335.95" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="700" y1="340" x2="735" y2="250"/>
+<polygon points="735,250 735.513,259.856 727.963,256.92" fill="#1f2328"/>
+<circle fill="#fff3cd" stroke="#9a6700" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" cx="760" cy="220" r="38"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="760" y="220" xml:space="preserve">+</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="middle" fill="#7a4d00" font-weight="normal" x="760" y="278" dominant-baseline="alphabetic" xml:space="preserve">三输入加法器</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="798" y1="220" x2="880" y2="220"/>
+<polygon points="880,220 871,224.05 871,215.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="880" y="180" width="100" height="80" rx="3"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="902" y="225" dominant-baseline="alphabetic" xml:space="preserve">D</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" font-weight="normal" x="948" y="225" dominant-baseline="alphabetic" xml:space="preserve">Q</text>
+<polygon fill="#ffffff" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="919,260 941,260 930,240"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="start" fill="#334e68" font-weight="normal" x="890" y="252" dominant-baseline="alphabetic" xml:space="preserve">CLK</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#334e68" font-weight="bold" x="930" y="172" dominant-baseline="alphabetic" xml:space="preserve">Y[7:0]</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="980" y1="220" x2="1040" y2="220"/>
+<polygon points="1040,220 1031,224.05 1031,215.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" fill="#5b6570" font-weight="normal" x="22" y="540" dominant-baseline="alphabetic" xml:space="preserve">为突出组合长路径，省略 clk/validsample 走线；乘法器与加法器之间无寄存器；不按比例。</text>
+</svg>

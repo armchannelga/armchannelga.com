@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img">
+<title>单 bit 跨时钟域同步结构：脉宽延长与基本同步器</title>
+<desc>上图：两个 clk_a 域寄存器、一个二输入或门、一个 clk_b 域寄存器；下图：clk_1 域一级寄存器与 clk_2 域两级同步寄存器。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="start" fill="#1f2328" font-weight="bold" x="30" y="36" dominant-baseline="alphabetic" xml:space="preserve">(a) 脉宽延长（情况一）</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="30" y="105" dominant-baseline="alphabetic" xml:space="preserve">输入</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="30" y1="120" x2="160" y2="120"/>
+<polygon points="160,120 151,124.05 151,115.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="160" y="90" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="205" y="120" xml:space="preserve">FF1</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="250" y1="120" x2="420" y2="120"/>
+<polygon points="420,120 411,124.05 411,115.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="310" y="142" dominant-baseline="alphabetic" xml:space="preserve">sig_a</text>
+<polyline fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="300,120 300,70 540,70 540,97 570,97"/>
+<polygon points="570,97 561,101.05 561,92.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="420" y="90" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="465" y="120" xml:space="preserve">FF2</text>
+<polyline fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="510,120 535,120 535,133 570,133"/>
+<polygon points="570,133 561,137.05 561,128.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="520" y="156" dominant-baseline="alphabetic" xml:space="preserve">sig_ad</text>
+<path fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" d="M 570 80 C 600 80 630 93 630 115 C 630 137 600 150 570 150 C 580 134 580 96 570 80 Z"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="600" y="121" xml:space="preserve">OR</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="630" y1="115" x2="690" y2="115"/>
+<polygon points="690,115 681,119.05 681,110.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="690" y="85" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="735" y="115" xml:space="preserve">FF3</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="780" y1="115" x2="860" y2="115"/>
+<polygon points="860,115 851,119.05 851,110.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="790" y="100" dominant-baseline="alphabetic" xml:space="preserve">sig_b</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="205" y1="205" x2="205" y2="150"/>
+<polygon points="205,150 209.05,159 200.95,159" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="465" y1="205" x2="465" y2="150"/>
+<polygon points="465,150 469.05,159 460.95,159" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="130" y1="205" x2="520" y2="205"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="130" y="226" dominant-baseline="alphabetic" xml:space="preserve">clk_a</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="735" y1="205" x2="735" y2="145"/>
+<polygon points="735,145 739.05,154 730.95,154" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="630" y1="205" x2="800" y2="205"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="630" y="226" dominant-baseline="alphabetic" xml:space="preserve">clk_b</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="start" fill="#1f2328" font-weight="bold" x="30" y="334" dominant-baseline="alphabetic" xml:space="preserve">(b) 基本同步器（打两拍）</text>
+<line fill="none" stroke="#57606a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="390" y1="385" x2="390" y2="575"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold" x="440" y="372" dominant-baseline="alphabetic" xml:space="preserve">Basic synchronizer</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="60" y="446" dominant-baseline="alphabetic" xml:space="preserve">输入</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="60" y1="460" x2="200" y2="460"/>
+<polygon points="200,460 191,464.05 191,455.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="200" y="430" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="245" y="460" xml:space="preserve">FF1</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="290" y1="460" x2="430" y2="460"/>
+<polygon points="430,460 421,464.05 421,455.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="430" y="430" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="475" y="460" xml:space="preserve">FF2</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="520" y1="460" x2="660" y2="460"/>
+<polygon points="660,460 651,464.05 651,455.95" fill="#1f2328"/>
+<rect fill="#eef6ff" stroke="#28668c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" x="660" y="430" width="90" height="60" rx="4"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="705" y="460" xml:space="preserve">FF3</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="750" y1="460" x2="850" y2="460"/>
+<polygon points="850,460 841,464.05 841,455.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="760" y="446" dominant-baseline="alphabetic" xml:space="preserve">To the design</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="245" y1="550" x2="245" y2="490"/>
+<polygon points="245,490 249.05,499 240.95,499" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="150" y1="550" x2="330" y2="550"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="150" y="572" dominant-baseline="alphabetic" xml:space="preserve">clk_1</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="475" y1="550" x2="475" y2="490"/>
+<polygon points="475,490 479.05,499 470.95,499" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="705" y1="550" x2="705" y2="490"/>
+<polygon points="705,490 709.05,499 700.95,499" fill="#1f2328"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="420" y1="550" x2="780" y2="550"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="420" y="572" dominant-baseline="alphabetic" xml:space="preserve">clk_2</text>
+</svg>

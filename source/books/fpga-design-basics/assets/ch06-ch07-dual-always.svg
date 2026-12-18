@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img">
+<title>双 always 风格（两段式）结构</title>
+<desc>第二进程为状态转移条件判断组合逻辑，第一进程为当前状态时序逻辑；右侧输出组合逻辑只画出从状态进入的连线。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect fill="#eaf2fb" stroke="#2f6fa8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="180" y="180" width="210" height="170" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="285" y="256.25" xml:space="preserve">状态转移条件</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="285" y="273.75" xml:space="preserve">判断组合逻辑</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" font-weight="bold" x="285" y="132" dominant-baseline="alphabetic" xml:space="preserve">第二进程</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" x="285" y="164" dominant-baseline="alphabetic" xml:space="preserve">组合逻辑</text>
+<rect fill="#fdf3e4" stroke="#b8792b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="470" y="180" width="180" height="170" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="560" y="256.25" xml:space="preserve">当前状态</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="560" y="273.75" xml:space="preserve">时序逻辑</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" font-weight="bold" x="560" y="132" dominant-baseline="alphabetic" xml:space="preserve">第一进程</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" x="560" y="164" dominant-baseline="alphabetic" xml:space="preserve">时序逻辑</text>
+<rect fill="#eaf2fb" stroke="#2f6fa8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="720" y="180" width="220" height="170" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="830" y="240.625" xml:space="preserve">输出的组合逻辑</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="830" y="256.875" xml:space="preserve">如果时序允许，</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="830" y="273.125" xml:space="preserve">尽量插入寄存器，</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" fill="#1f2328" dominant-baseline="central" x="830" y="289.375" xml:space="preserve">使其为寄存器输出</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" x="830" y="164" dominant-baseline="alphabetic" xml:space="preserve">组合逻辑</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="40" y1="250" x2="180" y2="250"/>
+<polygon points="180,250 171,254.05 171,245.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="100" y="234" dominant-baseline="alphabetic" xml:space="preserve">输入</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="390" y1="280" x2="470" y2="280"/>
+<polygon points="470,280 461,284.05 461,275.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="430" y="266" dominant-baseline="alphabetic" xml:space="preserve">下一状态</text>
+<circle fill="#1f2328" cx="690" cy="280" r="3"/>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="650" y1="280" x2="720" y2="280"/>
+<polygon points="720,280 711,284.05 711,275.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="690" y="266" dominant-baseline="alphabetic" xml:space="preserve">状态</text>
+<polyline fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="690,280 690,500 130,500 130,310 180,310"/>
+<polygon points="180,310 171,314.05 171,305.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="end" fill="#1f2328" x="165" y="298" dominant-baseline="alphabetic" xml:space="preserve">状态</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="560" y1="450" x2="560" y2="350"/>
+<polygon points="560,350 564.05,359 555.95,359" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="end" fill="#1f2328" x="548" y="472" dominant-baseline="alphabetic" xml:space="preserve">时钟</text>
+<line fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x1="940" y1="280" x2="1005" y2="280"/>
+<polygon points="1005,280 996,284.05 996,275.95" fill="#1f2328"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" text-anchor="start" fill="#1f2328" x="975" y="264" dominant-baseline="alphabetic" xml:space="preserve">输出</text>
+</svg>

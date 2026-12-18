@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img">
+<title>FPGA 设计知识地图</title>
+<desc>基本概念 12 项、常见设计技巧 12 项。</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" text-anchor="middle" fill="#334155" font-weight="bold" x="560" y="36" dominant-baseline="alphabetic" xml:space="preserve">知识地图</text>
+<rect fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="30" y="56" width="430" height="610" rx="18"/>
+<rect fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="660" y="56" width="430" height="610" rx="18"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" text-anchor="start" fill="#1f2328" font-weight="bold" x="52" y="96" dominant-baseline="alphabetic" xml:space="preserve">基本概念（12 项）</text>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" text-anchor="start" fill="#1f2328" font-weight="bold" x="682" y="96" dominant-baseline="alphabetic" xml:space="preserve">常见设计技巧（12 项）</text>
+<line fill="none" stroke="#dbe3ea" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" x1="50" y1="108" x2="440" y2="108"/>
+<line fill="none" stroke="#dbe3ea" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" x1="680" y1="108" x2="1070" y2="108"/>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="124" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="146" xml:space="preserve">同步电路和异步电路</text>
+<circle fill="#c0392b" cx="70" cy="141" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="141" xml:space="preserve">1</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="168" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="190" xml:space="preserve">竞争和冒险</text>
+<circle fill="#b45309" cx="70" cy="185" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="185" xml:space="preserve">2</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="212" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="234" xml:space="preserve">亚稳态</text>
+<circle fill="#2f855a" cx="70" cy="229" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="229" xml:space="preserve">3</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="256" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="278" xml:space="preserve">同步复位和异步复位</text>
+<circle fill="#1d4ed8" cx="70" cy="273" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="273" xml:space="preserve">4</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="300" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="322" xml:space="preserve">DFT</text>
+<circle fill="#7c3aed" cx="70" cy="317" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="317" xml:space="preserve">5</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="344" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="366" xml:space="preserve">PPA</text>
+<circle fill="#c2410c" cx="70" cy="361" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="361" xml:space="preserve">6</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="388" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="410" xml:space="preserve">harden划分</text>
+<circle fill="#15803d" cx="70" cy="405" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="405" xml:space="preserve">7</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="432" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="454" xml:space="preserve">触发器、锁存器、寄存器</text>
+<circle fill="#0e7490" cx="70" cy="449" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="449" xml:space="preserve">8</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="476" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="498" xml:space="preserve">Skew和Jitter</text>
+<circle fill="#0f766e" cx="70" cy="493" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="493" xml:space="preserve">9</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="520" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="542" xml:space="preserve">建立时间和保持时间</text>
+<circle fill="#be185d" cx="70" cy="537" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="537" xml:space="preserve">10</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="564" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="586" xml:space="preserve">系统的最高频率Fmax</text>
+<circle fill="#b91c1c" cx="70" cy="581" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="581" xml:space="preserve">11</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="48" y="608" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="92" y="630" xml:space="preserve">全局时钟、门控时钟和生成时钟</text>
+<circle fill="#a16207" cx="70" cy="625" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="70" y="625" xml:space="preserve">12</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="124" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="146" xml:space="preserve">编码基本规范</text>
+<circle fill="#c0392b" cx="700" cy="141" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="141" xml:space="preserve">1</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="168" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="190" xml:space="preserve">同步时序设计技巧</text>
+<circle fill="#b45309" cx="700" cy="185" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="185" xml:space="preserve">2</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="212" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="234" xml:space="preserve">时钟设计策略</text>
+<circle fill="#2f855a" cx="700" cy="229" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="229" xml:space="preserve">3</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="256" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="278" xml:space="preserve">乒乓操作</text>
+<circle fill="#1d4ed8" cx="700" cy="273" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="273" xml:space="preserve">4</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="300" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="322" xml:space="preserve">串并/并串转换</text>
+<circle fill="#7c3aed" cx="700" cy="317" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="317" xml:space="preserve">5</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="344" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="366" xml:space="preserve">流水线操作</text>
+<circle fill="#c2410c" cx="700" cy="361" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="361" xml:space="preserve">6</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="388" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="410" xml:space="preserve">状态机设计</text>
+<circle fill="#15803d" cx="700" cy="405" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="405" xml:space="preserve">7</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="432" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="454" xml:space="preserve">IP使用之缓存</text>
+<circle fill="#0e7490" cx="700" cy="449" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="449" xml:space="preserve">8</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="476" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="498" xml:space="preserve">模块划分</text>
+<circle fill="#0f766e" cx="700" cy="493" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="493" xml:space="preserve">9</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="520" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="542" xml:space="preserve">时序约束</text>
+<circle fill="#be185d" cx="700" cy="537" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="537" xml:space="preserve">10</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="564" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="586" xml:space="preserve">时序优化</text>
+<circle fill="#b91c1c" cx="700" cy="581" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="581" xml:space="preserve">11</text>
+<rect fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" x="678" y="608" width="394" height="34" rx="8"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" dominant-baseline="central" x="722" y="630" xml:space="preserve">设计的可测性和可维护性</text>
+<circle fill="#a16207" cx="700" cy="625" r="12"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="700" y="625" xml:space="preserve">12</text>
+<line fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="460" y1="360" x2="482" y2="360"/>
+<polygon points="482,360 473,364.05 473,355.95" fill="#94a3b8"/>
+<line fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" x1="660" y1="360" x2="638" y2="360"/>
+<polygon points="638,360 647,355.95 647,364.05" fill="#94a3b8"/>
+<circle fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" cx="560" cy="360" r="78"/>
+<circle fill="#1d4ed8" stroke="#1e40af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" cx="560" cy="360" r="62"/>
+<text font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold" dominant-baseline="central" x="560" y="360" xml:space="preserve">知识地图</text>
+</svg>

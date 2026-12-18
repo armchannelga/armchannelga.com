@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902.4" height="200" viewBox="0 0 902.4 200" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(-9.6 -60)">
+<rect x="19.2" y="80" width="192" height="160" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="105.6" y="135" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">A</text>
+<text x="86.4" y="155" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">CLOCK</text>
+<text x="86.4" y="175" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">LOGIC</text>
+<rect x="364.8" y="80" width="192" height="160" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="432" y="135" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">CLOCK</text>
+<text x="432" y="155" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">DOMAIN</text>
+<text x="422.4" y="175" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">TRANSFER</text>
+<rect x="710.4" y="80" width="192" height="160" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="796.8" y="135" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">B</text>
+<text x="777.6" y="155" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">CLOCK</text>
+<text x="777.6" y="175" font-family="Maple Mono, Noto Sans Mono CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1f2328" text-anchor="start" xml:space="preserve">LOGIC</text>
+<polyline points="211.2,170 220.8,170 288,170 288,170 355.2,170 364.8,170" fill="none" stroke="#1f2328" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="211.2,170 220.2,165.95 220.2,174.05" fill="#1f2328"/>
+<polygon points="364.8,170 355.8,174.05 355.8,165.95" fill="#1f2328"/>
+<polyline points="556.8,170 566.4,170 633.6,170 633.6,170 700.8,170 710.4,170" fill="none" stroke="#1f2328" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="556.8,170 565.8,165.95 565.8,174.05" fill="#1f2328"/>
+<polygon points="710.4,170 701.4,174.05 701.4,165.95" fill="#1f2328"/>
+</g>
+</svg>
