@@ -7,6 +7,8 @@ site:
   language: zh-CN
   cdn-path: /static
   navigation:
+    - title: FPGA教程
+      uri: /books/fpga-design-basics/index.html
     - title: Linux教程
       uri: /books/linux/index.html
     - title: 博客

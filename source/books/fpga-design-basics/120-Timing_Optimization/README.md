@@ -1,4 +1,4 @@
-# 11. 时序优化
+# 时序优化
 
 时序收敛最直观的信号，是布局布线后的时序报告出现负余量。此时可以先做两件事：检查约束和工具参数是否合理，再回到 RTL 看关键路径能否从结构上拆短。前者改变的是工具对目标的判断，后者改变的是电路本身。两者都不做，只靠反复综合碰运气，通常只是把问题推迟到下一次移植或换器件。
 
@@ -32,7 +32,7 @@
 
 **图 11-1　约束频率与实际速度的关系**
 
-![约束频率与实际速度的关系曲线](assets/ch10-ch11a-overconstraint-curve.svg)
+![约束频率与实际速度的关系曲线](/static/fpga-design-basics/ch10-ch11a-overconstraint-curve.svg)
 
 曲线不是单调上升的。在较低约束区间，提高约束频率会推动工具优化，实际速度随之提高；超过某个位置后，继续提高约束，实际速度反而回落并趋于平坦。下图给出曲线上的几个代表点：
 
@@ -89,7 +89,7 @@ endmodule
 
 **图 11-2　FIR 乘加电路中的长组合路径**
 
-![FIR 乘加电路中的长组合路径](assets/ch10-ch11a-fir-long-path.svg)
+![FIR 乘加电路中的长组合路径](/static/fpga-design-basics/ch10-ch11a-fir-long-path.svg)
 
 图中三路乘法器的输出直接进入三输入加法器，再进入输出寄存器，乘法器与加法器之间没有额外寄存器。在三路乘法并行完成的前提下，这条路径仍然同时包含一级乘法和一级三输入加法；如果乘法器和加法器的延时之和超过一个时钟周期，时序就不能满足。
 
@@ -122,7 +122,7 @@ endmodule
 
 **图 11-3　FIR 乘加路径插入乘积寄存器前（上）与插入后（下）**
 
-![FIR 乘加路径插入乘积寄存器前后的结构对比](assets/ch11b-fir-register-layer.svg)
+![FIR 乘加路径插入乘积寄存器前后的结构对比](/static/fpga-design-basics/ch11b-fir-register-layer.svg)
 
 图中 `X` 的两级寄存器与三组乘积寄存器的使能端都受 `validsample` 控制，输出寄存器没有使能端。因此第二种写法里，即使 `validsample` 为低，`Y` 也会每个时钟重新写入三个乘积之和；由于三个乘积寄存器保持原值，这个写入不会改变可见结果，但数据路径确实比未插入乘积寄存器的写法多了一拍延迟。实际模块应把 `validsample` 也延迟相应拍数，并在下游按延迟后的有效信号判断数据是否有效。
 
@@ -273,7 +273,7 @@ endmodule
 
 **图 11-4　优先级编码的 if/else if 链（上）与互斥假设下的并列 if（下）**
 
-![优先级编码与互斥假设下的并列 if 结构对比](assets/ch11b-priority-vs-parallel.svg)
+![优先级编码与互斥假设下的并列 if 结构对比](/static/fpga-design-basics/ch11b-priority-vs-parallel.svg)
 
 图中上半部分是优先级编码：低优先级分支的条件里带有高优先级控制位的反相，条件信号再进入选择网络；下半部分是去掉优先级后的并列 `if`，四个选择器分别由一位 `ctrl` 独立控制，每一位只在本位控制有效时采样 `in`，否则保持。寄存器从“带全局使能、配合条件门和选择网络”的形式，变成四个独立的位选择，路径上不再有优先级裁决链。
 
@@ -416,7 +416,7 @@ Logic Duplication 处理的是扇出和布线造成的长路径。典型场景�
 
 **图 11-5　寄存器复制前 D2.Q 的长走线（上）与复制后两个寄存器就近驱动（下）**
 
-![寄存器复制前后走线对比](assets/ch11b-logic-duplication.svg)
+![寄存器复制前后走线对比](/static/fpga-design-basics/ch11b-logic-duplication.svg)
 
 图中上半部分，`D1` 的输出经过 `Comb logic` 到达 `D2`，而 `D2.Q` 向上走一条横跨左右的长走线，同时驱动两端的负载。`D2` 的 `Q` 既承担数据输出，又承担两端的扇出，长走线的延时落在关键路径上。下半部分把 `D2` 复制成两个寄存器 `D2R1`、`D2R2`，两者都由同一组合逻辑的输出驱动；`D2R1` 就近驱动左侧负载，`D2R2` 就近驱动右侧负载。原来的长走线被拆成两条较短的走线，长度更均衡。
 
@@ -537,4 +537,4 @@ endmodule
 
 ---
 
-[← 上一篇：时序约束](10-时序约束.md) · [返回系列导读](00-系列导读.md) · [下一篇：设计的可测性和可维护性 →](12-设计的可测性和可维护性.md)
+[← 上一篇：时序约束](/books/fpga-design-basics/Timing_Constraints/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：设计的可测性和可维护性 →](/books/fpga-design-basics/Design_Testability_and_Maintainability/index.html)

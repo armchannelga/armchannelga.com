@@ -1,6 +1,6 @@
 # armchannelga.com
 
-李黎明的官方网站，记录 AI 时代的软硬件实践，目前提供 Linux 基础教程，以及 Web App、AI 编程等方向的项目博客。
+李黎明的官方网站，记录 AI 时代的软硬件实践，目前提供 FPGA 基础教程、Linux 基础教程，以及 Web App、AI 编程等方向的项目博客。
 
 网站使用 GitSite 生成静态页面，通过 GitHub Actions 部署到 GitHub Pages，正式域名为 <https://armchannelga.com>。
 
@@ -23,7 +23,7 @@ npm run preview
 
 ## 更新内容
 
-Linux 教程位于 `source/books/linux/`，博客位于 `source/blogs/all/`，均使用 Markdown 编写。网站身份、导航和页脚配置位于 `source/site.yml`，首页位于 `source/README.md`。
+FPGA 教程位于 `source/books/fpga-design-basics/`，Linux 教程位于 `source/books/linux/`，博客位于 `source/blogs/all/`，均使用 Markdown 编写。网站身份、导航和页脚配置位于 `source/site.yml`，首页位于 `source/README.md`。
 
 更新内容后，将修改提交并推送到 `main` 分支，GitHub Actions 会自动构建和部署。
 

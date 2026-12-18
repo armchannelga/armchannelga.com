@@ -1,4 +1,4 @@
-# 4. 乒乓操作
+# 乒乓操作
 
 数据流处理里经常遇到这样的矛盾：输入数据连续不断地到达，而后端运算需要一定时间才能处理完一块数据。如果只准备一块缓冲区，写入和读出就只能轮流进行，前端或后端至少有一方要停下来等待。乒乓操作用两块缓冲区把这两件事错开，让输入和输出同时进行。它体现的是 FPGA 设计中“用面积换速度”的思路：多一倍存储和一路选择逻辑，换来接续不断的数据流和更宽松的处理时序。
 
@@ -15,7 +15,7 @@
 
 数据缓冲模块可以是各种存储模块，常用的有双口 RAM（DPRAM）、单口 RAM（SPRAM）和 FIFO 等。选择哪种存储单元，取决于数据位宽、容量、读写端口数量以及是否需要同时读写。
 
-![乒乓操作的典型结构](assets/ch03-ch06-pingpong-basic.svg)
+![乒乓操作的典型结构](/static/fpga-design-basics/ch03-ch06-pingpong-basic.svg)
 
 *图 4-1　输入、输出两个 2选1 选择单元与两块缓冲模块交替配合，形成连续的数据通道。*
 
@@ -58,7 +58,7 @@
 
 在数据缓冲模块采用双口 RAM 的基础上，可以在 DPRAM 之后加入一级数据预处理模块。这个模块可以根据需要完成各种数据运算，例如在 WCDMA 设计中，对输入数据流进行解扩、解扰、去旋转等处理。
 
-![带数据预处理级的乒乓结构](assets/ch03-ch06-pingpong-dpram.svg)
+![带数据预处理级的乒乓结构](/static/fpga-design-basics/ch03-ch06-pingpong-dpram.svg)
 
 *图 4-2　在 DPRAM 缓冲之后加入数据预处理级，两条支路并行处理分流后的数据。*
 
@@ -74,4 +74,4 @@
 
 ---
 
-[← 上一篇：时钟设计策略](03-时钟设计策略.md) · [返回系列导读](00-系列导读.md) · [下一篇：串并转换 →](05-串并转换.md)
+[← 上一篇：时钟设计策略](/books/fpga-design-basics/Clock_Design_Strategy/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：串并转换 →](/books/fpga-design-basics/Serial-to-Parallel_Conversion/index.html)

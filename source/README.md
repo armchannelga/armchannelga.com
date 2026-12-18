@@ -4,6 +4,15 @@
 
 <div class="home-book-list">
     <div class="home-book-list-item">
+        <a href="/books/fpga-design-basics/index.html" class="home-book-list-image" aria-label="打开 FPGA 基础教程">
+            <div>
+                <img src="/static/cover/fpga.jpg" alt="极简瑞士风格的 FPGA 基础教程封面，包含芯片与电路网格元素" width="1280" height="720" />
+            </div>
+            <div class="home-book-list-title">FPGA 基础教程</div>
+            <div class="home-book-list-desc">从RTL编码到时序收敛的设计实践！</div>
+        </a>
+    </div>
+    <div class="home-book-list-item">
         <a href="/books/linux/index.html" class="home-book-list-image" aria-label="打开 Linux 基础教程">
             <div>
                 <img src="/static/cover/linux.jpg" alt="像素街机风格的 Linux 教程封面，包含 Tux 企鹅和终端元素" width="1280" height="720" />

@@ -1,4 +1,4 @@
-# 7. 状态机设计
+# 状态机设计
 
 有限状态机（Finite State Machine，FSM）是控制逻辑最常用的组织方式。它把系统的行为分解成有限个状态，在每个时钟沿根据当前状态和输入决定下一状态，再按照当前状态或当前状态与输入产生输出。数据通路负责"算"，状态机负责"什么时候算、按什么顺序算、遇到异常怎么办"。
 
@@ -36,7 +36,7 @@ $$
 
 输入除了进入次态逻辑，还有一条组合路径直接进入输出逻辑。因此 Mealy 型可以在输入变化的同一拍就给出响应，往往比 Moore 型少一个状态、少一拍延迟；代价是输入到输出之间存在组合路径，输入的毛刺会直接传向输出。
 
-![Moore 型与 Mealy 型状态机结构对比](assets/ch06-ch07-moore-mealy.svg)
+![Moore 型与 Mealy 型状态机结构对比](/static/fpga-design-basics/ch06-ch07-moore-mealy.svg)
 
 *图 7-1　Moore 型与 Mealy 型的状态机结构：两者共用次态逻辑和状态寄存器，区别在于输出逻辑是否接收输入端支路。*
 
@@ -175,7 +175,7 @@ Quartus Prime 允许通过枚举类型的编码风格控制状态的实现方式
 
 单 always 风格把当前状态和输出向量放在同一个时序 always 中描述。状态转移的条件判断、输出的赋值以及两者的寄存器更新都集中在一个块里。
 
-![单 always 风格结构](assets/ch06-ch07-single-always.svg)
+![单 always 风格结构](/static/fpga-design-basics/ch06-ch07-single-always.svg)
 
 *图 7-2　单 always 风格的结构：次态和下一状态的输出由组合逻辑产生，状态寄存器与输出寄存器在同一个时序进程中更新，状态再反馈回次态逻辑。*
 
@@ -235,7 +235,7 @@ endmodule
 
 双 always 风格用一个时序 always 更新当前状态，再用一个组合 always 根据当前状态和输入计算下一状态与输出。它常用于描述组合输出的 Moore 状态机，也常用于 Mealy 状态机。
 
-![双 always 风格结构](assets/ch06-ch07-dual-always.svg)
+![双 always 风格结构](/static/fpga-design-basics/ch06-ch07-dual-always.svg)
 
 *图 7-3　双 always 风格的结构：第一进程是状态寄存器，第二进程根据现态与输入计算次态和组合输出；若时序允许，可在输出组合逻辑后加寄存器。*
 
@@ -295,7 +295,7 @@ endmodule
 
 三 always 风格通常用于寄存器输出型 Moore 状态机或同步 Mealy 状态机：一个组合 always 产生下一状态，两个时序 always 分别产生当前状态和输出。也就是说，三段分别是"次态组合逻辑""状态寄存器""输出寄存器"。
 
-![三 always 风格结构](assets/ch07-ch09-three-always-block.svg)
+![三 always 风格结构](/static/fpga-design-basics/ch07-ch09-three-always-block.svg)
 
 *图 7-4　三 always 风格的结构：第二进程由现态和输入计算次态，第一进程寄存当前状态，第三进程由下一状态产生寄存器输出；两个时序进程共用时钟。*
 
@@ -429,4 +429,4 @@ One-Hot 编码尤其要注意非法状态恢复，因为 N 个触发器存在大
 
 ---
 
-[← 上一篇：流水线操作](06-流水线操作.md) · [返回系列导读](00-系列导读.md) · [下一篇：IP 使用之缓存 →](08-IP使用之缓存.md)
+[← 上一篇：流水线操作](/books/fpga-design-basics/Pipelining/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：IP 使用之缓存 →](/books/fpga-design-basics/IP_Usage_Cache/index.html)

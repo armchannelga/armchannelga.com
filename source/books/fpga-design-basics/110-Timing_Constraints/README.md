@@ -1,4 +1,4 @@
-# 10. 时序约束
+# 时序约束
 
 时序约束是设计者对时序需求的量化表达。综合、映射和布局布线工具根据它决定逻辑结构、资源映射和布线策略；静态时序分析工具根据它判断一条路径是否满足建立时间和保持时间要求，并给出余量。约束写得不对，工具并不会“自动理解”设计意图，报告看起来完整，结论却可能没有意义。
 
@@ -30,7 +30,7 @@
 
 **图 10-1　寄存器到寄存器时序路径**
 
-![寄存器到寄存器时序路径与延迟标注](assets/ch10-ch11a-reg2reg-path.svg)
+![寄存器到寄存器时序路径与延迟标注](/static/fpga-design-basics/ch10-ch11a-reg2reg-path.svg)
 
 图中两个同步元件之间的路径包括：时钟源到发射寄存器的时钟支路延迟 $T_{\mathrm{cd1}}$，发射寄存器的时钟输出时间 $T_{\mathrm{cko}}$，中间的组合逻辑延时 $T_{\mathrm{logic}}$ 和网线延时 $T_{\mathrm{net}}$，以及捕获寄存器的建立时间 $T_{\mathrm{setup}}$。时钟源到捕获寄存器的时钟支路延迟记为 $T_{\mathrm{cd2}}$。
 
@@ -129,7 +129,7 @@ create_clock -name devclk -period 10 -waveform {2.5 5} [get_ports ClkIn]
 
 **图 10-2　主时钟波形**
 
-![Primary Clocks 波形：sysclk 与 devclk](assets/ch10-ch11a-primary-clock-waveforms.svg)
+![Primary Clocks 波形：sysclk 与 devclk](/static/fpga-design-basics/ch10-ch11a-primary-clock-waveforms.svg)
 
 `sysclk` 为 10 ns 周期、50% 占空比；`devclk` 为 10 ns 周期、25% 占空比，上升沿相对 `sysclk` 延后 2.5 ns。周期和波形一旦定义，工具就会按这些边沿关系分析寄存器到寄存器路径，以及后续输入输出偏移约束的参考边沿。
 
@@ -146,7 +146,7 @@ create_clock -name devclk -period 10 -waveform {2.5 5} [get_ports ClkIn]
 
 **图 10-3　虚拟时钟用于输入延迟约束的场景**
 
-![虚拟时钟用于输入/输出延迟约束的典型场景](assets/ch10-ch11a-virtual-clock-scenario.svg)
+![虚拟时钟用于输入/输出延迟约束的典型场景](/static/fpga-design-basics/ch10-ch11a-virtual-clock-scenario.svg)
 
 对应的 XDC 示例为：
 
@@ -205,7 +205,7 @@ create_generated_clock -name clkshift -source [get_pins mmcm0/CLKIN] -edges {1 2
 
 **图 10-4　生成时钟示例波形**
 
-![Generated Clock 示例时钟波形](assets/ch10-ch11a-generated-clock-waveforms.svg)
+![Generated Clock 示例时钟波形](/static/fpga-design-basics/ch10-ch11a-generated-clock-waveforms.svg)
 
 生成时钟与主时钟的关系也可以通过 `-divide_by`、`-multiply_by` 等参数描述。需要相移、波形反转或非整数比关系时，`-edges` 与 `-edge_shift` 更直接。无论用哪种方式，都应保证生成时钟的定义点、源点和主时钟定义形成一条可追踪的链路；同一时钟不要在多处重复定义，否则工具可能把同一条路径当成多个不同的时钟关系来分析。
 
@@ -215,7 +215,7 @@ create_generated_clock -name clkshift -source [get_pins mmcm0/CLKIN] -edges {1 2
 
 **图 10-5　输入偏移约束的时序路径**
 
-![输入偏移约束的时序路径](assets/ch10-ch11a-input-delay-path.svg)
+![输入偏移约束的时序路径](/static/fpga-design-basics/ch10-ch11a-input-delay-path.svg)
 
 图中上游器件的寄存器在时钟沿之后经过 $T_{\mathrm{cko}}$、$T_{\mathrm{output}}$ 和连接路径延时 $T_{\mathrm{logic}}$，把数据送到开发中器件的输入引脚；这个时刻记为 $T_{\mathrm{arrival}}$。数据进入器件后，还要经过输入路径延时 $T_{\mathrm{input}}$，才能到达捕获寄存器的 D 端，并满足 $T_{\mathrm{setup}}$。
 
@@ -253,7 +253,7 @@ $$
 
 **图 10-6　输入偏移约束的时序关系**
 
-![输入偏移约束的时序关系示意](assets/ch10-ch11a-input-delay-timing.svg)
+![输入偏移约束的时序关系示意](/static/fpga-design-basics/ch10-ch11a-input-delay-timing.svg)
 
 图中时钟周期取 16 个相对时间格，$T_{\mathrm{cko}} = 2$、$T_{\mathrm{output}} = 3$、$T_{\mathrm{logic}} = 2$、$T_{\mathrm{input}} = 5$、$T_{\mathrm{setup}} = 3$。这些段长用于说明公式2与建立不等式的相对关系，不对应具体器件的时序参数。
 
@@ -285,7 +285,7 @@ $T_{\mathrm{arrival,max}}$ 越大，留给片内输入路径和建立时间的�
 
 **图 10-7　输出偏移约束的时序路径**
 
-![输出偏移约束的时序路径](assets/ch10-ch11a-output-delay-path.svg)
+![输出偏移约束的时序路径](/static/fpga-design-basics/ch10-ch11a-output-delay-path.svg)
 
 ### 10.8.1 路径与公式
 
@@ -327,7 +327,7 @@ $$
 
 **图 10-8　输出偏移约束的时序关系**
 
-![输出偏移约束的时序关系示意](assets/ch10-ch11a-output-delay-timing.svg)
+![输出偏移约束的时序关系示意](/static/fpga-design-basics/ch10-ch11a-output-delay-timing.svg)
 
 图中时钟周期取 16 个相对时间格，$T_{\mathrm{cko}} = 2$、$T_{\mathrm{output}} = 4$、$T_{\mathrm{logic}} = 3$、$T_{\mathrm{input}} = 3$、$T_{\mathrm{setup}} = 2$、$T_{\mathrm{stable}} = 8$。这些数值用于说明公式3与输出建立条件的相对关系，不对应具体器件的时序参数。
 
@@ -446,4 +446,4 @@ set_clock_groups -asynchronous \
 
 ---
 
-[← 上一篇：模块划分](09-模块划分.md) · [返回系列导读](00-系列导读.md) · [下一篇：时序优化 →](11-时序优化.md)
+[← 上一篇：模块划分](/books/fpga-design-basics/Module_Partitioning/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：时序优化 →](/books/fpga-design-basics/Timing_Optimization/index.html)

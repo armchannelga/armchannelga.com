@@ -1,4 +1,4 @@
-# 9. 模块划分
+# 模块划分
 
 模块划分是 RTL 阶段少数会同时影响“人”和“工具”的决策。对人来说，它决定项目成员能否并行开发、能否复用、能否把一个问题定位在某个边界内；对工具来说，它决定综合、映射和布局布线时能看到多大的优化范围，决定时序约束能否落在清晰的起点和终点上，也决定增量综合与实现能否只重做局部。
 
@@ -120,7 +120,7 @@ FPGA/IC 设计始终在时序和面积之间取舍。模块划分的作用，是
 
 **图 9-1　按时钟域划分模块**
 
-![按时钟域划分模块](assets/ch07-ch09-clock-domain-block.svg)
+![按时钟域划分模块](/static/fpga-design-basics/ch07-ch09-clock-domain-block.svg)
 
 图中 A 时钟域逻辑和 B 时钟域逻辑之间，通过独立的“时钟域传输”模块连接。这个中间模块承担同步器、握手或异步 FIFO 的职责，两侧的接口都应当是寄存器输出。模块边界在这里不仅是代码组织方式，也是 CDC 的隔离边界：A 域的组合逻辑不能直接穿到 B 域，B 域的组合逻辑也不能反向穿回 A 域。
 
@@ -151,4 +151,4 @@ FPGA/IC 设计始终在时序和面积之间取舍。模块划分的作用，是
 
 ---
 
-[← 上一篇：IP 使用之缓存](08-IP使用之缓存.md) · [返回系列导读](00-系列导读.md) · [下一篇：时序约束 →](10-时序约束.md)
+[← 上一篇：IP 使用之缓存](/books/fpga-design-basics/IP_Usage_Cache/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：时序约束 →](/books/fpga-design-basics/Timing_Constraints/index.html)

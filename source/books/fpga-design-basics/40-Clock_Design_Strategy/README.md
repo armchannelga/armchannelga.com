@@ -1,4 +1,4 @@
-# 3. 时钟设计策略
+# 时钟设计策略
 
 同步 FPGA 设计的每一步都踩在时钟节拍上。时钟路径一旦引入无法预期的偏斜或抖动，后面再精细的数据通路也可能失效。因此，时钟设计的第一原则不是“先让电路跑起来”，而是先决定时钟从哪里来、走哪条网络、由什么控制它何时更新。全局时钟资源、时钟使能、专用时钟缓冲原语和硬件频率综合单元，分别对应这四件事。
 
@@ -73,4 +73,4 @@ $$
 
 ---
 
-[← 上一篇：同步时序设计](02-同步时序设计.md) · [返回系列导读](00-系列导读.md) · [下一篇：乒乓操作 →](04-乒乓操作.md)
+[← 上一篇：同步时序设计](/books/fpga-design-basics/Synchronous_Sequential_Design/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：乒乓操作 →](/books/fpga-design-basics/Ping-Pong_Operation/index.html)

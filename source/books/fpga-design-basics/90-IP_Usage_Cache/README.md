@@ -1,4 +1,4 @@
-# 8. IP 使用之缓存
+# IP 使用之缓存
 
 FIFO 和 RAM 是 FPGA 数据通路里最常见的两类存储 IP。FIFO 负责“按顺序进出”，用指针和标志把生产者与消费者的速率差吸收掉；RAM 负责“按地址存取”，把数据放在一个可以随机访问的阵列里。二者经常落在同一批物理存储资源上，但接口语义、时序行为和配置侧重点并不相同。
 
@@ -30,7 +30,7 @@ FIFO（First In First Out）是一个顺序队列：先写入的数据先读出�
 
 **图 8-1　FIFO 在 Standard 与 FWFT 模式下的读时序**
 
-![FIFO 在 Standard 与 FWFT 模式下的读时序](assets/ch07-ch09-fifo-read-timing.svg)
+![FIFO 在 Standard 与 FWFT 模式下的读时序](/static/fpga-design-basics/ch07-ch09-fifo-read-timing.svg)
 
 读时序里有三段关系值得逐拍看清。
 
@@ -186,4 +186,4 @@ $$
 
 ---
 
-[← 上一篇：状态机设计](07-状态机设计.md) · [返回系列导读](00-系列导读.md) · [下一篇：模块划分 →](09-模块划分.md)
+[← 上一篇：状态机设计](/books/fpga-design-basics/State_Machine_Design/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：模块划分 →](/books/fpga-design-basics/Module_Partitioning/index.html)

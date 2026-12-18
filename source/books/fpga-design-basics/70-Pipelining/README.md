@@ -1,10 +1,10 @@
-# 6. 流水线操作
+# 流水线操作
 
 当一段组合逻辑的延时超过系统时钟周期时，最直接的办法是在路径中间插入寄存器，把一次完整的计算拆成若干段。每一段只完成一部分运算，时钟周期由"最长的那一段"决定，而不是由"整条路径"决定。这种用寄存器切分组合路径的结构就是流水线。
 
 流水线提升的是**吞吐率**，不是单条数据的完成速度。插入寄存器后，一条数据要经过更多拍才能到达输出；但与此同时，每一拍都可以有新数据进入，系统在稳定状态下可以连续输出结果。理解这一取舍，是判断流水线是否值得使用的前提。
 
-![n 级流水线级联结构](assets/ch03-ch06-pipeline-structure.svg)
+![n 级流水线级联结构](/static/fpga-design-basics/ch03-ch06-pipeline-structure.svg)
 
 *图 6-1　n 级流水线级联结构：相邻两级之间用寄存器隔离，数据沿单一直线方向逐级推进。*
 
@@ -117,7 +117,7 @@ endmodule
 
 图 6-2 把四步流水线的运行过程画成时间与步骤的二维表：纵向是时间，横向是 Step 1 到 Step 4，a 到 e 五条数据链依次进入。图中有两套记号：a1 是刚进入第 1 级的数据，经过第 1 级后成为 a2，再经过第 2 级成为 a3，依此类推，a5 是离开第 4 级后的结果。
 
-![四步流水线的时空推进](assets/ch03-ch06-pipeline-timing.svg)
+![四步流水线的时空推进](/static/fpga-design-basics/ch03-ch06-pipeline-timing.svg)
 
 *图 6-2　四步流水线的时空推进：每一拍有一条新数据链进入 Step 1，已有数据链则整体向右推进一级。*
 
@@ -184,4 +184,4 @@ $t_{\mathrm{pre}} < t_{\mathrm{post}}$ 表示前级产生数据的速度快于�
 
 ---
 
-[← 上一篇：串并转换](05-串并转换.md) · [返回系列导读](00-系列导读.md) · [下一篇：状态机设计 →](07-状态机设计.md)
+[← 上一篇：串并转换](/books/fpga-design-basics/Serial-to-Parallel_Conversion/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：状态机设计 →](/books/fpga-design-basics/State_Machine_Design/index.html)

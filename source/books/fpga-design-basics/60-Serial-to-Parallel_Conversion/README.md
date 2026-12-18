@@ -1,4 +1,4 @@
-# 5. 串并转换
+# 串并转换
 
 串并转换和并串转换是数据流接口里最基础的两类操作。前者把一位一位到达的数据攒成并行字，后者把并行字按位依次送出。它们看起来只是连线方式和移位方向的改变，但在 FPGA 内部，选择寄存器、RAM 还是多路复用，会直接决定面积、吞吐和时延。串并转换因此既是数据流处理的常用手段，也是面积与速度互换思想的直接体现。
 
@@ -72,7 +72,7 @@ assign srl_out = shift_reg[3];
 
 串并/并串转换的选择不只影响接口，也影响整个数据通路的资源分配。以 4 个天线的 4096 点数据为例，可以对比两种 IFFT 实现方案。
 
-![并行与串行 IFFT 方案对比](assets/ch03-ch06-ifft-compare.svg)
+![并行与串行 IFFT 方案对比](/static/fpga-design-basics/ch03-ch06-ifft-compare.svg)
 
 *图 5-1　4 个并行 IFFT 与 1 个串行复用 IFFT 在面积和时延上的取舍。*
 
@@ -91,4 +91,4 @@ assign srl_out = shift_reg[3];
 
 ---
 
-[← 上一篇：乒乓操作](04-乒乓操作.md) · [返回系列导读](00-系列导读.md) · [下一篇：流水线操作 →](06-流水线操作.md)
+[← 上一篇：乒乓操作](/books/fpga-design-basics/Ping-Pong_Operation/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：流水线操作 →](/books/fpga-design-basics/Pipelining/index.html)

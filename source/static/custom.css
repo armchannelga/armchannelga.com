@@ -191,7 +191,9 @@ div.home-blog-list div.home-blog-list-item {
     scroll-margin-top: 24px;
 }
 
-#gsi-blog-content table {
+#gsi-blog-content table,
+#gsi-chapter-content table,
+#gsi-page-content table {
     display: block;
     max-width: 100%;
     overflow-x: auto;
@@ -357,6 +359,20 @@ a.site-author-social:hover {
 @media (max-width: 767px) {
     .site-footer-inner {
         gap: 0 9px;
+    }
+
+    #gsi-chapter-content .katex {
+        display: inline-block;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        vertical-align: middle;
+    }
+
+    #gsi-chapter-content .katex-display {
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
     }
 }
 

@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://armchannelga.com/</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Series_Guide/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Basic_Coding_Standards/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Synchronous_Sequential_Design/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Clock_Design_Strategy/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Ping-Pong_Operation/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Serial-to-Parallel_Conversion/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Pipelining/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/State_Machine_Design/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/IP_Usage_Cache/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Module_Partitioning/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Timing_Constraints/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Timing_Optimization/index.html</loc></url>
+  <url><loc>https://armchannelga.com/books/fpga-design-basics/Design_Testability_and_Maintainability/index.html</loc></url>
   <url><loc>https://armchannelga.com/books/linux/introduction/index.html</loc></url>
   <url><loc>https://armchannelga.com/books/linux/history/index.html</loc></url>
   <url><loc>https://armchannelga.com/books/linux/install/index.html</loc></url>

@@ -1,4 +1,4 @@
-# 2. 同步时序设计
+# 同步时序设计
 
 一个设计里出现两个时钟，跨时钟域问题就随之而来。信号从 `clk_a` 域产生、要送到 `clk_b` 域使用时，不能简单地拉一根线过去：接收端的触发器只认识自己的时钟沿，如果采样沿正好落在信号跳变附近，它可能进入亚稳态，输出在一段时间内既不是 0 也不是 1；如果脉冲太窄，它甚至可能一脚都踩不到。跨时钟域处理的核心，就是让“不确定”不进入后续逻辑。
 
@@ -10,7 +10,7 @@
 
 第一是漏采。如果脉冲高电平的宽度小于 `clkb` 的一个周期，那么有可能整个脉冲都落在两个相邻的 `clkb` 采样沿之间，`clkb` 域的寄存器根本看不到它。第二是不稳定。即使脉冲足够宽、必然会被采到，采样沿仍可能正好撞上信号从 0 变 1 或从 1 变 0 的瞬间，此时触发器输出会在一段时间内处于不确定状态，也就是图中标出的 `not stable` 区间。
 
-![单 bit 输入信号跨时钟域采样的两种情况](assets/ch01-ch02-single-bit-cdc-timing.svg)
+![单 bit 输入信号跨时钟域采样的两种情况](/static/fpga-design-basics/ch01-ch02-single-bit-cdc-timing.svg)
 
 *图 2-1　单 bit 输入信号跨时钟域采样的两种情况：上组为源信号宽度小于 `clkb` 一个周期，下组为大于 `clkb` 一个周期*
 
@@ -93,7 +93,7 @@ endmodule
 
 展宽后的 `sig_a_ext` 要保证高电平宽度大于 `clkb` 的一个完整周期，否则仍然可能漏采。图中两拍相或只把宽度增加到约两个 `clka` 周期，这适用于 `clka` 周期与 `clkb` 周期接近、或 `clka` 较慢的场合；如果 `clka` 远快于 `clkb`，两个 `clka` 周期可能还不到一个 `clkb` 周期，就需要增加延迟级数，或者用一个计数器把高电平保持到足够长。展宽只是把“可能漏采”变成“必定被采到”，采样结果是否稳定仍由后面的两级同步器负责，所以 `sig_a_ext` 必须继续进入 `cdc_sync2`，不能直接接到 `clkb` 域逻辑。
 
-![单 bit 跨时钟域的信号同步结构](assets/ch01-ch02-synchronizer-pulse-extend.svg)
+![单 bit 跨时钟域的信号同步结构](/static/fpga-design-basics/ch01-ch02-synchronizer-pulse-extend.svg)
 
 *图 2-2　单 bit 跨时钟域的信号同步结构：（a）脉宽延长；（b）基本同步器（打两拍）*
 
@@ -189,7 +189,7 @@ endmodule
 
 `S_di_buf` 每个时钟沿采样一次 `I_di`，第二个 `always` 块直接判断 `S_di_buf` 是否等于 1，一旦相等就把 `S_do` 置 1 并保持。仿真过程里，`I_di` 从 `00` 变到 `0F` 的时刻，最低位比其它位更早完成翻转，于是总线上出现了一个很短时间的 `01`：
 
-![慢变多 bit 信号的错误采样波形](assets/ch01-ch02-multibit-error-sampling.svg)
+![慢变多 bit 信号的错误采样波形](/static/fpga-design-basics/ch01-ch02-multibit-error-sampling.svg)
 
 *图 2-3　慢变多 bit 信号的错误采样波形*
 
@@ -241,7 +241,7 @@ endmodule
 
 除非有特殊原因，同步设计应当避免混用上升沿和下降沿触发。原因不在于代码风格，而在于时序预算：上升沿触发和下降沿触发之间的组合逻辑路径只有半个时钟周期。
 
-![时钟上升沿与下降沿混用后的同步路径](assets/ch01-ch02-mixed-edge-fmax.svg)
+![时钟上升沿与下降沿混用后的同步路径](/static/fpga-design-basics/ch01-ch02-mixed-edge-fmax.svg)
 
 *图 2-4　时钟上升沿与下降沿混用后的同步路径*
 
@@ -287,4 +287,4 @@ endmodule
 
 ---
 
-[← 上一篇：编码基本规范](01-编码基本规范.md) · [返回系列导读](00-系列导读.md) · [下一篇：时钟设计策略 →](03-时钟设计策略.md)
+[← 上一篇：编码基本规范](/books/fpga-design-basics/Basic_Coding_Standards/index.html) · [返回系列导读](/books/fpga-design-basics/Series_Guide/index.html) · [下一篇：时钟设计策略 →](/books/fpga-design-basics/Clock_Design_Strategy/index.html)
